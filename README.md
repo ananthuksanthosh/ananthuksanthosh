@@ -1,36 +1,93 @@
 # Ananthu K Santhosh
 
-**Final-year BCA (Cybersecurity) student** · Kottayam, Kerala, India
+**Aspiring CloudOps Engineer** · AWS · Linux · Python · SQL · Kottayam, Kerala
 
-Seeking entry-level **SOC Analyst / Cybersecurity Analyst** roles. I build and test security projects in network reconnaissance, IoT firmware security and secure web applications.
+Final-year BCA (Cybersecurity) student seeking an entry-level **CloudOps Engineer** role, with a long-term interest in AWS Cloud and Site Reliability Engineering. I bring hands-on work in Linux, networking, cloud deployment and security hardening.
 
 [Portfolio](https://ananthu-portfolio-sigma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ananthu-k-santhosh) · [Email](mailto:ananthuksanthosh2006@gmail.com)
 
 ## Experience
 
-**AI-Integrated Cloud, DevOps & Cybersecurity Intern**, IPSR Solutions Ltd. (240 hours)
+**Cybersecurity and Cloud Security Intern**, IPSR Solutions Ltd., Kottayam (240 hours, May–June 2026)
+
+- Administered Linux servers and applied secure configuration practices
+- Monitored network activity to identify issues and misconfigurations
+- Assessed and hardened Linux, AWS and Azure environments
+- Reviewed cloud security architecture and identified hardening opportunities
 
 ## Featured Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [SecureOTA](https://github.com/ananthuksanthosh/SecureOTA-Design-and-Implementation-of-a-Cloud-Based-OTA-Firmware-Security-Framework-for-IoT-Devices) | Signed over-the-air firmware updates for IoT devices with two-party approval, role-based access and audit logs | Python, FastAPI, Ed25519, ESP8266 |
-| [SYN RECON](https://github.com/ananthuksanthosh/synrecon) | TCP SYN scanner with service enumeration, for authorised testing | Python, Scapy |
-| [MEDOX](https://github.com/ananthuksanthosh/medox-healthcare-platform) | Multi-hospital healthcare platform with patient, doctor and admin portals | Next.js, React, Node.js, Prisma, MySQL |
-| [Enterprise Office Network](https://github.com/ananthuksanthosh/enterprise-office-network-gns3) | Segmented office network with routing, NAT, DHCP and ACL firewall rules | GNS3, Cisco 7200 |
+### [MEDOX: Multi-Hospital Healthcare Platform](https://github.com/ananthuksanthosh/medox-healthcare-platform)
+A healthcare management system deployed and configured on AWS.
+
+- Runs with Nginx, PM2 and MySQL
+- Secured with JWT authentication, Helmet headers, rate limiting and Fail2Ban
+
+`AWS` `Nginx` `PM2` `Next.js` `Node.js` `Prisma` `MySQL`
+
+### [SecureOTA: IoT Firmware Update Security](https://github.com/ananthuksanthosh/SecureOTA-Design-and-Implementation-of-a-Cloud-Based-OTA-Firmware-Security-Framework-for-IoT-Devices)
+Cloud-based final-year project (in progress): a framework for delivering verified over-the-air firmware to ESP8266/ESP32 devices.
+
+- Signs each release with Ed25519 and verifies SHA-256 integrity
+- Requires two-party approval: the manufacturer publishes, the device owner approves
+- Blocks downgrades and tampered binaries, with role-based access and audit logs
+
+`AWS` `Python` `FastAPI` `SQLAlchemy` `JavaScript` `ESP8266`
+
+### [Dockerized To-Do App](https://github.com/ananthuksanthosh/python-todo-docker)
+A Flask web application containerised for consistent, repeatable deployment.
+
+`Python` `Flask` `Docker` `Docker Compose`
+
+### [Portfolio Website](https://github.com/ananthuksanthosh/ananthu-portfolio)
+Cloud and cybersecurity portfolio published on Vercel with a GitHub CI/CD workflow.
+
+`Vercel` `GitHub` `CI/CD`
+
+### [Enterprise Office Network Simulation](https://github.com/ananthuksanthosh/enterprise-office-network-gns3)
+A segmented office, admin and customer network built in GNS3.
+
+- Static routing, NAT and DHCP on Cisco 7200 routers
+- Extended ACLs that block office and customer access to the admin network
+
+`GNS3` `Cisco IOS`
+
+### [SYN RECON: TCP Reconnaissance Tool](https://github.com/ananthuksanthosh/synrecon)
+A modular scanner for education and authorised penetration testing.
+
+- Discovers open ports with TCP SYN probes, using concurrent scanning
+- Identifies services such as FTP, SSH, HTTP, SMB, MQTT and MySQL
+- Reports response latency and falls back to generic detection for other services
+
+`Python` `Scapy` `Linux`
 
 ## Skills
 
 | Area | Tools and technologies |
 | --- | --- |
-| Security testing | Nmap, Burp Suite, Nikto, Gobuster, Metasploit |
-| Network analysis | Wireshark, Netcat, DNS enumeration |
-| Cloud | AWS (IAM, EC2, S3, VPC, RDS, KMS, CloudTrail), Azure |
-| IoT security | MQTT, Mosquitto, TLS, OpenSSL, Binwalk |
-| Programming | Python, Java, JavaScript, TypeScript, SQL |
-| DevOps | Git, Docker, GitHub Actions, Jenkins, Azure DevOps |
-| Operating systems | Kali Linux, Linux |
+| Cloud | AWS (EC2, S3, RDS, IAM, VPC, CloudTrail, KMS), Microsoft Azure |
+| Automation and containers | GitHub Actions, CI/CD, YAML, Docker, Docker Compose, Kubernetes (introductory) |
+| Linux and operations | Linux administration, Nginx, PM2, troubleshooting, Windows |
+| Monitoring | CloudTrail, network monitoring, Wireshark, Fail2Ban |
+| Networking | TCP/IP, subnetting, ACLs, NAT, DHCP, firewalls, GNS3, Cisco IOS, Nmap |
+| Scripting and data | Python, SQL, MySQL, Git |
+| Security | IAM, hardening, misconfiguration assessment, architecture review, JWT |
 
-## Currently Learning
+## Achievements
 
-SOC operations, SIEM and digital forensics.
+- **3rd place among 264 participants**, Cloud Shift: Rewriting Infrastructure, IPSR Solutions
+
+## Certifications
+
+- Datacom Introduction to Cloud Job Simulation, Forage
+- Deloitte Australia Cyber Job Simulation, Forage
+- Containers & Kubernetes Made Easy with OpenShift (participation), Red Hat
+- AI-Integrated Cloud, DevOps & Cybersecurity (30 hours), IPSR Solutions
+
+## Education
+
+**BCA, Cybersecurity Specialization**, Marian College Kuttikkanam (Autonomous), 2024–2027 · CGPA 7.73
+
+## Contact
+
+Open to CloudOps and cloud opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/ananthu-k-santhosh) or by [email](mailto:ananthuksanthosh2006@gmail.com).
